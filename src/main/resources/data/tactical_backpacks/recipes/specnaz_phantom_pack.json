@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "GNG",
+    "OBO",
+    "GNG"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gray_dye"
+    },
+    "N": {
+      "item": "minecraft:netherite_scrap"
+    },
+    "O": {
+      "item": "minecraft:obsidian"
+    },
+    "B": {
+      "item": "tactical_backpacks:commander_assault_pack"
+    }
+  },
+  "result": {
+    "item": "tactical_backpacks:specnaz_phantom_pack"
+  }
+}

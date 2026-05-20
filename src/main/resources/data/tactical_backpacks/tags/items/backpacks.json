@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "tactical_backpacks:private_field_pack",
+    "tactical_backpacks:sergeant_tactical_ruck",
+    "tactical_backpacks:commander_assault_pack",
+    "tactical_backpacks:specnaz_phantom_pack"
+  ]
+}

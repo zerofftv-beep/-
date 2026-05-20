@@ -1,0 +1,10 @@
+{
+  "itemGroup.tactical_backpacks.tab": "Tactical Backpacks",
+  "item.tactical_backpacks.private_field_pack": "Private's Field Pack",
+  "item.tactical_backpacks.sergeant_tactical_ruck": "Sergeant's Tactical Ruck",
+  "item.tactical_backpacks.commander_assault_pack": "Commander's Assault Pack",
+  "item.tactical_backpacks.specnaz_phantom_pack": "Specnaz Phantom Pack",
+  "tooltip.tactical_backpacks.capacity": "%s military storage slots",
+  "tooltip.tactical_backpacks.no_nested": "Backpacks cannot be stored inside backpacks",
+  "container.tactical_backpacks.backpack": "Tactical Backpack"
+}

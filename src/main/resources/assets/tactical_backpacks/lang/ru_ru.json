@@ -1,0 +1,10 @@
+{
+  "itemGroup.tactical_backpacks.tab": "Тактические рюкзаки",
+  "item.tactical_backpacks.private_field_pack": "Полевая сумка рядового",
+  "item.tactical_backpacks.sergeant_tactical_ruck": "Тактический ранец сержанта",
+  "item.tactical_backpacks.commander_assault_pack": "Штурмовой рюкзак командира",
+  "item.tactical_backpacks.specnaz_phantom_pack": "Рюкзак спецназа «Фантом»",
+  "tooltip.tactical_backpacks.capacity": "%s слотов военного хранения",
+  "tooltip.tactical_backpacks.no_nested": "Рюкзаки нельзя складывать внутрь рюкзаков",
+  "container.tactical_backpacks.backpack": "Тактический рюкзак"
+}
